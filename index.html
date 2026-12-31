@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Poorvika ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+ --wine:#4c0927;
+ --pink:#ff9cce;
+ --gold:#f6d69b;
+}
+
+body{
+ background:#10030d;
+ color:white;
+ font-family:'Poppins',sans-serif;
+ overflow:hidden;
+}
+
+.screen{
+ position:absolute;
+ inset:0;
+ min-height:100dvh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ text-align:center;
+ padding:25px;
+ overflow-y:auto;
+ opacity:0;
+ visibility:hidden;
+ transform:scale(1.05);
+ transition:opacity .8s,transform .8s,visibility .8s;
+ background:
+ radial-gradient(ellipse at 50% 40%,#651537 0%,#280819 48%,#10030d 100%);
+}
+
+.screen.active{
+ opacity:1;
+ visibility:visible;
+ transform:scale(1);
+ z-index:2;
+}
+
+#particles{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:10;
+ overflow:hidden;
+}
+
+.particle{
+ position:absolute;
+ bottom:-30px;
+ animation:floatUp linear forwards;
+ pointer-events:none;
+}
+
+@keyframes floatUp{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.stars{
+ position:absolute;
+ inset:0;
+ pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 20% 30%,#fff9 50%,transparent),
+ radial-gradient(2px 2px at 70% 20%,#fff9 50%,transparent),
+ radial-gradient(1px 1px at 40% 80%,#fff9 50%,transparent),
+ radial-gradient(2px 2px at 85% 65%,#fff9 50%,transparent);
+ background-size:190px 190px;
+ animation:stars 12s linear infinite;
+}
+@keyframes stars{to{transform:translateY(-30px)}}
+
+h1{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(55px,13vw,95px);
+ font-weight:400;
+ color:#ffb5d6;
+ text-shadow:0 0 15px #ff5da8,0 0 45px #ff397d;
+}
+
+.small{
+ font-size:11px;
+ letter-spacing:5px;
+ color:var(--gold);
+ margin-bottom:18px;
+}
+
+.sub{
+ color:#e9c8d8;
+ font-size:13px;
+ line-height:2;
+ margin-top:12px;
+}
+
+.btn{
+ background:linear-gradient(120deg,#a92e60,#e65c92);
+ border:1px solid #ffc2db;
+ color:white;
+ padding:14px 28px;
+ border-radius:50px;
+ margin-top:30px;
+ font-family:inherit;
+ font-size:13px;
+ letter-spacing:1px;
+ cursor:pointer;
+ box-shadow:0 0 25px #e65c9266;
+ transition:.3s;
+}
+.btn:active{transform:scale(.94)}
+
+.heart{
+ font-size:65px;
+ filter:drop-shadow(0 0 20px #ff4c91);
+ animation:heartbeat 1.4s infinite;
+}
+@keyframes heartbeat{
+ 50%{transform:scale(1.2)}
+}
+
+/* gift */
+
+.gift{
+ width:125px;
+ height:105px;
+ position:relative;
+ margin:35px auto 0;
+ cursor:pointer;
+ animation:bounce 2s infinite;
+}
+@keyframes bounce{
+ 50%{transform:translateY(-13px)}
+}
+.gift-body{
+ position:absolute;
+ bottom:0;
+ width:125px;
+ height:75px;
+ background:linear-gradient(120deg,#a32254,#e95b93);
+ border:2px solid #ffd2e2;
+ border-radius:5px;
+}
+.gift-lid{
+ position:absolute;
+ top:15px;
+ left:-9px;
+ width:143px;
+ height:27px;
+ background:linear-gradient(120deg,#f1a0c2,#bd3266);
+ border:2px solid #ffe2ec;
+ border-radius:5px;
+ transition:.8s;
+ z-index:2;
+}
+.ribbon{
+ position:absolute;
+ top:0;
+ left:49px;
+ width:25px;
+ height:105px;
+ background:#f6d69b;
+ z-index:1;
+}
+.gift:active .gift-lid{transform:translateY(-50px) rotate(-15deg)}
+
+/* letter */
+
+.letter{
+ width:100%;
+ max-width:440px;
+ background:linear-gradient(145deg,#fff0f4,#f8d8e5);
+ color:#56223a;
+ padding:27px 23px;
+ border-radius:5px;
+ border:2px solid #d9a4b9;
+ box-shadow:0 0 40px #ff86bb44;
+ position:relative;
+ animation:letterIn 1s ease;
+ text-align:left;
+}
+@keyframes letterIn{
+ from{transform:translateY(40px) scale(.9);opacity:0}
+ to{transform:translateY(0) scale(1);opacity:1}
+}
+.letter h2{
+ font-family:'Great Vibes',cursive;
+ font-size:39px;
+ text-align:center;
+ color:#9b2455;
+ margin-bottom:16px;
+}
+.letter p{
+ font-family:'Cormorant Garamond',serif;
+ font-size:17px;
+ line-height:1.65;
+ margin-bottom:12px;
+}
+.sign{
+ text-align:right;
+ color:#a12b5b;
+ font-size:22px!important;
+ font-family:'Great Vibes',cursive!important;
+}
+
+/* fireworks */
+
+.firework{
+ position:absolute;
+ width:5px;height:5px;
+ border-radius:50%;
+ animation:explode 1.4s ease-out forwards;
+ box-shadow:0 0 12px 3px #ffb4d6;
+}
+@keyframes explode{
+ from{transform:scale(.1);opacity:1}
+ to{transform:scale(13);opacity:0}
+}
+
+.finaltext{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(45px,11vw,80px);
+ color:#ffb7d9;
+ text-shadow:0 0 30px #ff5a9d;
+}
+
+.footer{
+ font-size:10px;
+ letter-spacing:3px;
+ color:#d5a6bd;
+ margin-top:30px;
+}
+
+</style>
+</head>
+<body>
+
+<div id="particles"></div>
+
+<!-- INTRO -->
+<section class="screen active" id="intro">
+<div class="stars"></div>
+<div class="small">A LITTLE SOMETHING FOR YOU</div>
+<div class="heart">♡</div>
+<p class="sub">Before the new year begins...</p>
+<h1 id="name">Poorvika</h1>
+<p class="sub">I made something special just for you.</p>
+<button class="btn" onclick="go('gift')">ENTER YOUR SURPRISE ✨</button>
+</section>
+
+<!-- GIFT -->
+<section class="screen" id="gift">
+<div class="stars"></div>
+<div class="small">A SPECIAL GIFT</div>
+<h1 style="font-size:55px">Just for you</h1>
+<p class="sub">Something beautiful is waiting inside...</p>
+<div class="gift" onclick="openGift()">
+<div class="gift-lid"></div>
+<div class="gift-body"></div>
+<div class="ribbon"></div>
+</div>
+<p class="sub">Tap the gift to open it 🎁</p>
+</section>
+
+<!-- CELEBRATION -->
+<section class="screen" id="celebrate">
+<div class="stars"></div>
+<div class="small">A BRAND NEW CHAPTER</div>
+<h1 style="font-size:100px">2027</h1>
+<div class="heart">💗</div>
+<p class="sub">
+365 new days.<br>
+New dreams. New memories.<br>
+And more beautiful moments together.
+</p>
+<button class="btn" onclick="go('letter')">OPEN MY LETTER 💌</button>
+</section>
+
+<!-- LETTER -->
+<section class="screen" id="letter">
+<div class="small">WORDS FROM MY HEART</div>
+<div class="letter">
+<h2>My Dearest Poorvika,</h2>
+<p>Happy New Year, my love! ✨</p>
+<p>A new year has begun, and honestly, one of the best things I could wish for is to have you by my side through all the beautiful moments waiting for us.</p>
+<p>You make my days brighter in ways you probably don't even realise. Your smile, your little talks, your silly moments and everything about you mean so much to me.</p>
+<p>I don't need a perfect year. I just want a year filled with us, more laughter, more memories, endless conversations and countless little reasons to fall for you all over again.</p>
+<p>I hope 2027 brings you everything your heart desires. I want to see you happy, smiling and achieving every little dream you have.</p>
+<p>And whenever things get difficult, remember that you have someone who genuinely cares about you and believes in you.</p>
+<p><b>Thank you for being my favourite part of life.</b></p>
+<p>Here's to another year of loving you, choosing you and making beautiful memories together.</p>
+<p class="sign">Your Shivanshu ❤️</p>
+</div>
+<button class="btn" onclick="go('final')">ONE LAST THING... 💗</button>
+</section>
+
+<!-- FINAL -->
+<section class="screen" id="final">
+<div class="stars"></div>
+<div class="small">A WISH FOR MY FAVOURITE PERSON</div>
+<div class="heart">💗</div>
+<div class="finaltext">Happy New Year</div>
+<h1 style="font-size:65px">Poorvika</h1>
+<p class="sub">May your 2027 be as beautiful as your heart.</p>
+<p style="color:#f6d69b;margin-top:35px;letter-spacing:3px">
+I LOVE YOU ❤️
+</p>
+<p class="footer">MADE WITH LOVE BY SHIVANSHU</p>
+<button class="btn" onclick="restart()">WATCH AGAIN ↻</button>
+</section>
+
+<script>
+function go(id){
+ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ petals();
+}
+
+function petals(){
+ const container=document.getElementById('particles');
+ for(let i=0;i<18;i++){
+  let p=document.createElement('span');
+  p.className='particle';
+  p.textContent=['♥','✦','♡','🌸','✨'][Math.floor(Math.random()*5)];
+  p.style.left=Math.random()*100+'%';
+  p.style.animationDuration=(4+Math.random()*5)+'s';
+  p.style.animationDelay=Math.random()*2+'s';
+  p.style.fontSize=(13+Math.random()*19)+'px';
+  container.appendChild(p);
+  setTimeout(()=>p.remove(),10000);
+ }
+}
+
+function openGift(){
+ const lid=document.querySelector('.gift-lid');
+ lid.style.transform='translateY(-70px) rotate(-20deg)';
+ setTimeout(()=>go('celebrate'),850);
+}
+
+function restart(){
+ go('intro');
+}
+
+function fireworks(){
+ const section=document.getElementById('final');
+ for(let i=0;i<35;i++){
+  let f=document.createElement('span');
+  f.className='firework';
+  f.style.left=(10+Math.random()*80)+'%';
+  f.style.top=(10+Math.random()*65)+'%';
+  f.style.animationDelay=Math.random()*.9+'s';
+  section.appendChild(f);
+  setTimeout(()=>f.remove(),2500);
+ }
+}
+setInterval(()=>{
+ if(document.getElementById('final').classList.contains('active')){
+  fireworks();
+ }
+},1500);
+
+petals();
+</script>
+</body>
+</html>
